@@ -1,0 +1,9 @@
+.env
+raw
+dataset/data/dataset
+dataset/extracted
+long_sample
+
+sample-audio
+tf_env
+dataset-analysis/dataset
